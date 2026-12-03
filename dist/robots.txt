@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shaad-saifi-portfolio.saifi-5128.chatgpt.site/sitemap.xml
